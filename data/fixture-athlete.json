@@ -1,0 +1,38 @@
+{
+  "profile": {
+    "athleteId": "fixture-athlete-001",
+    "sports": ["run", "bike", "gym"],
+    "weeklyAvailabilityHrs": 9
+  },
+  "history": [
+    { "date": "2026-06-22", "sport": "run", "tss": 90, "durationMin": 70 },
+    { "date": "2026-06-23", "sport": "bike", "tss": 80, "durationMin": 90 },
+    { "date": "2026-06-24", "sport": "gym", "tss": 40, "durationMin": 50 },
+    { "date": "2026-06-25", "sport": "run", "tss": 100, "durationMin": 75 },
+    { "date": "2026-06-26", "sport": "bike", "tss": 70, "durationMin": 75 },
+    { "date": "2026-06-27", "sport": "run", "tss": 70, "durationMin": 55 },
+    { "date": "2026-06-28", "sport": "rest", "tss": 0, "durationMin": 0 },
+    { "date": "2026-06-29", "sport": "run", "tss": 85, "durationMin": 65 },
+    { "date": "2026-06-30", "sport": "bike", "tss": 85, "durationMin": 90 },
+    { "date": "2026-07-01", "sport": "gym", "tss": 40, "durationMin": 50 },
+    { "date": "2026-07-02", "sport": "run", "tss": 95, "durationMin": 70 },
+    { "date": "2026-07-03", "sport": "bike", "tss": 75, "durationMin": 80 },
+    { "date": "2026-07-04", "sport": "run", "tss": 75, "durationMin": 55 },
+    { "date": "2026-07-05", "sport": "rest", "tss": 0, "durationMin": 0 },
+    { "date": "2026-07-06", "sport": "run", "tss": 85, "durationMin": 65 },
+    { "date": "2026-07-07", "sport": "bike", "tss": 80, "durationMin": 85 },
+    { "date": "2026-07-08", "sport": "gym", "tss": 40, "durationMin": 50 },
+    { "date": "2026-07-09", "sport": "run", "tss": 95, "durationMin": 70 },
+    { "date": "2026-07-10", "sport": "bike", "tss": 75, "durationMin": 80 },
+    { "date": "2026-07-11", "sport": "run", "tss": 80, "durationMin": 60 },
+    { "date": "2026-07-12", "sport": "rest", "tss": 0, "durationMin": 0 },
+    { "date": "2026-07-13", "sport": "run", "tss": 125, "durationMin": 90 },
+    { "date": "2026-07-14", "sport": "bike", "tss": 110, "durationMin": 110 },
+    { "date": "2026-07-15", "sport": "gym", "tss": 50, "durationMin": 60 },
+    { "date": "2026-07-16", "sport": "run", "tss": 135, "durationMin": 95 },
+    { "date": "2026-07-17", "sport": "bike", "tss": 100, "durationMin": 100 },
+    { "date": "2026-07-18", "sport": "run", "tss": 120, "durationMin": 85 },
+    { "date": "2026-07-19", "sport": "rest", "tss": 0, "durationMin": 0 }
+  ],
+  "currentAcwr": 1.28
+}
