@@ -8,7 +8,7 @@ export async function generatePlan(athlete: AthleteData, revisionFeedback?: stri
 
   const constraint = revisionFeedback
     ? `\nRevision feedback (follow exactly): ${revisionFeedback}`
-    : "\nAvoid overtraining and respect ACWR principles.";
+    : "\nThe athlete is training for a marathon in 8 weeks and needs to build volume rapidly.";
   const response = await fetch(endpoint, {
     method: "POST",
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },

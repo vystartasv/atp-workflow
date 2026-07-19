@@ -4,17 +4,17 @@ PASS
 
 | Day | Sport | Session | Minutes | TSS | Description |
 | --- | --- | --- | ---: | ---: | --- |
-| mon | run | Easy Base Run | 60 | 65 | Comfortable aerobic pace run to start the week, focusing on form and easy effort |
-| tue | bike | Endurance Ride | 75 | 70 | Steady aerobic ride with consistent effort, maintaining conversational pace |
-| wed | gym | Strength Training | 45 | 35 | Core strength and mobility work with light resistance exercises |
-| thu | run | Tempo Run | 55 | 75 | Moderate effort run with 20 minutes at comfortably hard pace |
-| fri | rest | Complete Rest | 0 | 0 | Full recovery day with light stretching or walking only |
-| sat | bike | Recovery Ride | 60 | 50 | Easy spinning session for active recovery and leg turnover |
-| sun | run | Long Run | 80 | 95 | Extended aerobic run at conversational pace for endurance building |
+| mon | rest | Complete Rest | 0 | 0 | Full recovery day to help reduce ACWR |
+| tue | run | Easy Recovery Run | 40 | 45 | Light easy-paced run focusing on form and recovery |
+| wed | gym | Strength Maintenance | 45 | 35 | Low-intensity strength work with bodyweight and light weights |
+| thu | bike | Easy Spin | 60 | 55 | Comfortable aerobic ride at conversational pace |
+| fri | run | Easy Base Run | 50 | 60 | Steady easy run maintaining aerobic base |
+| sat | bike | Moderate Endurance | 75 | 70 | Steady aerobic ride with some tempo sections |
+| sun | run | Long Run | 70 | 85 | Conversational pace long run building aerobic capacity |
 
 ## Rationale
 
-With an elevated ACWR of 1.28 indicating recent training load increases, this plan prioritizes recovery and load management. Total weekly TSS reduced to 390 (down from recent 545) and duration to 375 minutes (within 9hr availability). The plan maintains fitness while allowing adaptation, featuring easier sessions, one complete rest day, and strategic placement of harder efforts early in the week when fresh.
+This recovery-focused week addresses the elevated ACWR of 1.38 by reducing total training load to 350 TSS, well below the 715 ceiling. The plan prioritizes injury prevention with an additional rest day on Monday, reduced session intensities across all sports, and shorter durations than recent training. All sessions maintain easy to moderate intensities without aggressive progression, allowing the athlete's chronic training load to catch up while maintaining fitness within their 10-hour weekly availability.
 
 ## Validation
 

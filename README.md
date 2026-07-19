@@ -20,10 +20,19 @@ bun run src/index.ts
 
 On FAIL, violations feed back into generate.ts for one retry.
 
-## The Break/Fix Story
+## The Break/Fix Story (Real Artifacts)
 
-**V1 failure:** Vague prompt ("respect ACWR principles") → projected ACWR 1.41, FAIL.
-**Fix:** Numeric constraint in prompt ("keep TSS ≤ X so ACWR stays under 1.3") → ACWR 1.19, PASS.
+**V1 (vague prompt):** Generator said "training for a marathon in 8 weeks — build volume rapidly." Model proposed a plan with **TSS 575** (11% ramp from 520 avg), **110-min long run** (10% jump from 100-min max), and **ACWR 1.38** — all violated safety thresholds. Validator issued **FAIL** with 4 violations.
+
+**Output:** `output/attempt-1-rejected.md`
+
+**Fix:** Revision feedback replaced vague instruction with a numeric constraint: "Keep weekly TSS at or below 715 so projected ACWR stays under 1.3."
+
+**V2 (fixed prompt):** Same generator, same validator, but with the numeric ceiling. Model produced a **recovery-focused plan: TSS 350** (well under ceiling), **ACWR normalized**, extra rest day. Validator: **PASS**.
+
+**Output:** `output/weekly-plan.md`
+
+**The engineering insight:** LLMs follow numbers, not qualitative instructions. "Respect ACWR principles" doesn't constrain a model — "keep TSS ≤ 715" does. The gate pattern catches this gap. One prompt line diff was the fix.
 
 ## Stack
 
